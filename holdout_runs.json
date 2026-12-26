@@ -1,0 +1,6 @@
+{
+  "run_at": "2026-12-26T12:24:12.758633+00:00",
+  "fingerprint": "a0438940c95ecfb4a4fc65934c76b78f66a2ef0053a61ff3bee583dab79e0de1",
+  "verdict": "PASS: beats random timing and survives double the assumed cost",
+  "sharpe_net": 0.9731563287329266
+}
